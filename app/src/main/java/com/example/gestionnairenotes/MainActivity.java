@@ -151,7 +151,7 @@ public class MainActivity extends AppCompatActivity {
         title.setText(note.getTitle() + (note.isFavorite() ? "  ★" : "  ☆"));
         title.setTextSize(24);
         title.setTextColor(Color.BLACK);
-        title.setTypeface(null, 1);
+        title.setTypeface(null, android.graphics.Typeface.BOLD);
 
         TextView date = new TextView(this);
         date.setText(note.getDate());

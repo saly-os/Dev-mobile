@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mainRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mes Notes"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#000000" />
+
+    <EditText
+        android:id="@+id/searchEditText"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Rechercher une note"
+        android:padding="12dp"
+        android:layout_marginTop="16dp"
+        android:background="#EEEEEE"
+        android:singleLine="true" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/favoriteButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Favoris" />
+
+        <Button
+            android:id="@+id/sortButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tri" />
+
+        <Button
+            android:id="@+id/darkModeButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sombre" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="Aucune notes"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#828282" />
+
+    <ScrollView
+        android:id="@+id/notesScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/notesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/colorPalette"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:visibility="gone"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <View
+            android:id="@+id/colorGreen"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_margin="6dp"
+            android:background="#219653" />
+
+        <View
+            android:id="@+id/colorRed"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_margin="6dp"
+            android:background="#EB5757" />
+
+        <View
+            android:id="@+id/colorBlue"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_margin="6dp"
+            android:background="#2F80ED" />
+
+        <View
+            android:id="@+id/colorYellow"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_margin="6dp"
+            android:background="#F2C94C" />
+
+        <View
+            android:id="@+id/colorOrange"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_margin="6dp"
+            android:background="#F2994A" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/addButton"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="end"
+        android:text="+"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
